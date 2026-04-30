@@ -1,0 +1,189 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATL Soluciones Hídricas</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f9fc;
+  color: #1a1a1a;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+nav a {
+  margin-left: 25px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0077b6;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #0077b6, #00b4d8, #caf0f8);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 55px;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* SECCIONES */
+.section {
+  padding: 120px 50px;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+  color: #0077b6;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0077b6;
+  color: white;
+}
+
+/* BOTÓN */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #0077b6;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ATL</div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <div>
+    <h1>Gestión Inteligente del Agua</h1>
+    <p>Eficiencia, control y sustentabilidad en consumo hídrico</p>
+    <a href="#contacto" class="btn">Contáctanos</a>
+  </div>
+</section>
+
+<section id="servicios" class="section">
+  <h2>Servicios</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Medición de Consumo</h3>
+      <p>Monitoreo preciso del uso de agua en instalaciones.</p>
+    </div>
+    <div class="card">
+      <h3>Optimización</h3>
+      <p>Reducción de desperdicio y eficiencia operativa.</p>
+    </div>
+    <div class="card">
+      <h3>Infraestructura</h3>
+      <p>Diseño e implementación de sistemas hidráulicos.</p>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="section">
+  <h2>Proyectos</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Planta de Tratamiento</h3>
+      <p>Optimización de recursos hídricos industriales.</p>
+    </div>
+    <div class="card">
+      <h3>Sistema de Control</h3>
+      <p>Automatización de consumo de agua.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section">
+  <h2>Contacto</h2>
+  <p>Email: contacto@atlagua.com</p>
+  <p>Tel: +52 55 1234 5678</p>
+</section>
+
+<footer>
+  <p>© 2026 ATL Soluciones Hídricas</p>
+</footer>
+
+</body>
+</html>
